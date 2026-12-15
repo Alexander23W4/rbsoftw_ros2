@@ -90,3 +90,10 @@ ros2 pkg create --build-type &lt;build-type&gt; &lt;package_name&gt;
 .action
 
 这样一个需要执行一段时间的行为，使用动作的通信机制就更为合适，就像装了一个进度条，我们可以随时把控进度  还可以随时发送一个取消运动的命令
+
+
+## 参数
+
+数据传输方式
+全局字典
+参数可共享
