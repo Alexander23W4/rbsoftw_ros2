@@ -39,3 +39,15 @@ ros2 topic list
 ros2 topic echo /turtle1/pose
 
 ros2 topic pub --rate 1 /turtle1/cmd_vel geometry_msgs/msg/Twist "{linear: {x: 2.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 1.8}}"
+
+
+## 工作空间
+dev_ws
+rosdepc install -i --from-path src --rosdistro humble -y   [用rosdepc工具ROS功能包的package.xml,把里面声明的系统依赖全部解析并安装好]
+
+
+## 功能包 package
+
+建立功能包
+ros2 pkg create --build-type &lt;build-type&gt; &lt;package_name&gt;
+
