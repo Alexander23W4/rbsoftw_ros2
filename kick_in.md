@@ -28,3 +28,14 @@ ROS2把这个最不稳定的角色请走了，节点可以通过另外一套disc
 
 
 ## 启动节点
+ros2 run turtlesim turtlesim_node
+
+ros2 node list [正在运行的节点]
+
+ros2 node info /turtlesim [查看正在运行的某个节点的详细信息]
+
+ros2 topic list
+
+ros2 topic echo /turtle1/pose
+
+ros2 topic pub --rate 1 /turtle1/cmd_vel geometry_msgs/msg/Twist "{linear: {x: 2.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 1.8}}"
