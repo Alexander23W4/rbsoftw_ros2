@@ -1,0 +1,15 @@
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/ament_index/resource_index/package_run_dependencies/learning_pkg_c
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/ament_index/resource_index/parent_prefix_path/learning_pkg_c
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/environment/ament_prefix_path.sh
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/environment/ament_prefix_path.dsv
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/environment/path.sh
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/environment/path.dsv
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/local_setup.bash
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/local_setup.sh
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/local_setup.zsh
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/local_setup.dsv
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/package.dsv
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/ament_index/resource_index/packages/learning_pkg_c
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/cmake/learning_pkg_cConfig.cmake
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/cmake/learning_pkg_cConfig-version.cmake
+/home/wang/ros2/dev_ws_start/install/learning_pkg_c/share/learning_pkg_c/package.xml

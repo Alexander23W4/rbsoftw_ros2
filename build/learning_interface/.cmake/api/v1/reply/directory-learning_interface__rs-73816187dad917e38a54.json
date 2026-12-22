@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "learning_interface__rs",
+		"source" : "/home/wang/ros2/dev_ws_start/build/learning_interface/learning_interface__rs"
+	}
+}
