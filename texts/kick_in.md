@@ -109,3 +109,5 @@ package_name：新建功能包的名字。
 数据传输方式
 全局字典
 参数可共享
+
+ros2 param set param_declare robot_name turtle
