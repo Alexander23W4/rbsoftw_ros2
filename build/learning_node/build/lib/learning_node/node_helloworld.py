@@ -6,6 +6,10 @@
 @说明: ROS2节点示例-发布“Hello World”日志信息, 使用面向过程的实现方式
 """
 
+"""
+编程接口初始化创建节点并初始化实现节点功能销毁节点并关闭接口
+"""
+
 import rclpy                                     # ROS2 Python接口库
 from rclpy.node import Node                      # ROS2 节点类
 import time
