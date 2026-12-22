@@ -1,9 +1,0 @@
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/uninstall.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/learning_pkg_c_uninstall.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/test.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/edit_cache.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/rebuild_cache.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/list_install_components.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/install.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/install/local.dir
-/home/wang/ros2/dev_ws_start/build/learning_pkg_c/CMakeFiles/install/strip.dir
